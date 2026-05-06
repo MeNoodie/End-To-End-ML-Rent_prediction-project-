@@ -1,1 +1,4 @@
 Rent_prediction/dataset
+/data_loader.py
+/model_trainer.py
+/preprocessor.py
